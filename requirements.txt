@@ -1,0 +1,8 @@
+flask>=3.0
+pyserial>=3.5
+PyJWT>=2.8.0
+bcrypt>=4.1.0
+flask-cors>=4.0.0
+langchain-core>=0.3
+langchain-anthropic>=0.3
+langchain-openai>=0.3
